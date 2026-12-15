@@ -1,0 +1,54 @@
+{
+  "run_id": "EV-EDU-2026-041",
+  "analysis": {
+    "risk_rating": "high",
+    "executive_summary": "Analysis of test-bench run EV-EDU-2026-041 for permanent magnet synchronous motor EM-042 indicates thermal limit exceedances during high-load operation. Stator temperature reached 151.6 C against a 145.0 C limit, and coolant temperature reached 88.4 C against an 85.0 C limit at timestamp 2026-11-18T09:30:40Z. Additionally, DC bus voltage dropped to 386.2 V under high load, triggering a voltage sag warning.",
+    "findings": [
+      {
+        "title": "Stator Thermal Limit Exceeded",
+        "evidence": "Stator temperature reached 151.6 C at 2026-11-18T09:30:40Z, exceeding the 145.0 C operating limit by 6.6 C.",
+        "severity": "high"
+      },
+      {
+        "title": "Coolant Temperature Limit Exceeded",
+        "evidence": "Coolant temperature reached 88.4 C at 2026-11-18T09:30:40Z, exceeding the 85.0 C operating limit by 3.4 C.",
+        "severity": "medium"
+      },
+      {
+        "title": "DC Bus Voltage Sag",
+        "evidence": "Battery voltage dropped to 386.2 V at 2026-11-18T09:30:40Z during high-load operation (198 Nm at 5600 RPM).",
+        "severity": "medium"
+      }
+    ],
+    "recommendations": [
+      "Evaluate cooling system performance and flow rates to address the coolant temperature exceedance.",
+      "Investigate battery pack internal resistance and state of charge management to mitigate DC bus voltage sags.",
+      "Review current load profile limits to protect the stator from exceeding maximum thermal thresholds."
+    ],
+    "limitations": [
+      "Analysis is restricted to the provided telemetry timestamps and logged warning events.",
+      "External environmental factors during the test run were not provided."
+    ]
+  },
+  "tool_results": {
+    "check_thermal_limits": {
+      "stator_limit_c": 145.0,
+      "stator_temp_c": 151.6,
+      "stator_exceeded": true,
+      "stator_margin_c": -6.6,
+      "coolant_limit_c": 85.0,
+      "coolant_temp_c": 88.4,
+      "coolant_exceeded": true,
+      "coolant_margin_c": -3.4,
+      "any_limit_exceeded": true,
+      "status": "exceeded"
+    },
+    "calculate_mechanical_power": {
+      "rpm": 5600,
+      "torque_nm": 198,
+      "mechanical_power_kw": 116.11,
+      "is_plausible": true,
+      "plausibility_issues": []
+    }
+  }
+}

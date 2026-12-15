@@ -1,0 +1,84 @@
+{
+  "run_id": "EV-EDU-2026-041",
+  "motor": {
+    "type": "PMSM",
+    "identifier": "EM-042",
+    "nominal_power_kw": 120,
+    "nominal_voltage_v": 400
+  },
+  "telemetry": [
+    {
+      "timestamp": "2026-11-18T09:30:00Z",
+      "rpm": 1500,
+      "torque_nm": 82,
+      "stator_temp_c": 72.4,
+      "coolant_temp_c": 31.2,
+      "battery_voltage_v": 401.8
+    },
+    {
+      "timestamp": "2026-11-18T09:30:10Z",
+      "rpm": 3000,
+      "torque_nm": 145,
+      "stator_temp_c": 98.7,
+      "coolant_temp_c": 43.8,
+      "battery_voltage_v": 398.6
+    },
+    {
+      "timestamp": "2026-11-18T09:30:20Z",
+      "rpm": 4500,
+      "torque_nm": 178,
+      "stator_temp_c": 126.3,
+      "coolant_temp_c": 64.5,
+      "battery_voltage_v": 394.1
+    },
+    {
+      "timestamp": "2026-11-18T09:30:30Z",
+      "rpm": 5200,
+      "torque_nm": 191,
+      "stator_temp_c": 143.8,
+      "coolant_temp_c": 82.1,
+      "battery_voltage_v": 389.7
+    },
+    {
+      "timestamp": "2026-11-18T09:30:40Z",
+      "rpm": 5600,
+      "torque_nm": 198,
+      "stator_temp_c": 151.6,
+      "coolant_temp_c": 88.4,
+      "battery_voltage_v": 386.2
+    },
+    {
+      "timestamp": "2026-11-18T09:30:50Z",
+      "rpm": 5400,
+      "torque_nm": 185,
+      "stator_temp_c": 148.2,
+      "coolant_temp_c": 87.1,
+      "battery_voltage_v": 388.5
+    },
+    {
+      "timestamp": "2026-11-18T09:31:00Z",
+      "rpm": 2000,
+      "torque_nm": 65,
+      "stator_temp_c": 137.4,
+      "coolant_temp_c": 79.6,
+      "battery_voltage_v": 397.3
+    }
+  ],
+  "warnings": [
+    {
+      "timestamp": "2026-11-18T09:30:40Z",
+      "code": "STATOR_TEMP_HIGH",
+      "message": "Stator temperature exceeded the 145 °C operating limit."
+    },
+    {
+      "timestamp": "2026-11-18T09:30:40Z",
+      "code": "COOLANT_TEMP_HIGH",
+      "message": "Coolant temperature exceeded the 85 °C operating limit."
+    },
+    {
+      "timestamp": "2026-11-18T09:30:50Z",
+      "code": "DC_BUS_VOLTAGE_SAG",
+      "message": "Battery voltage dropped below 390 V during high-load operation."
+    }
+  ]
+}
